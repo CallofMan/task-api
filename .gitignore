@@ -1,0 +1,9 @@
+/vendor/
+/.env
+/storage/*.sqlite
+/storage/logs/*.log
+.phpunit.result.cache
+.phpunit.cache/
+/.idea/
+/.vscode/
+*.log
